@@ -82,6 +82,14 @@ The callback function must take 4 arguments:
 - the number of iterations that already happened
 - the total number of iterations.
 
+## Initilize your network
+
+Before being able to train or predict anything, you need to initilize the graph. Indeed, we use theano so we need to compile down every function.
+To initialize the network, just call: 
+``` Python
+LSTM.init_graph()
+```
+
 ## Train your network
 Just call the `train` method with the following arguments: 
 - `x_train` your training set (of size `N*T*nb_inputs` where N is the number of examples, T is the the time (LSTM layers work through time) ans nb_inputs is the numberof neurons of your input_layer (you know, the one you gave directly into the init method).
