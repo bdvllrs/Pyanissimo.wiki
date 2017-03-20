@@ -66,10 +66,10 @@ It will print something like :
 ```
 10% exécuté, erreur : 100
 ```
-Meaning 10% executed, cost : 100.
+Meaning 10% executed, cost: 100.
 
 ### `add_snapshot_callback`
-It will save snapshot of the weights and biases every `period` iterations. (Make sure to have a `/data/snapshot` folder if you are using this callback.
+It will save snapshot of the weights and biases every `period` iterations. (Make sure to have a `/data/snapshot` folder if you are using this callback).
 
 ### Add your own callback
 The `add_callback` method allowes you to add your own callback. It takes 2 arguments: 
