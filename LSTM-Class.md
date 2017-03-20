@@ -87,7 +87,7 @@ The callback function must take 4 arguments:
 Before being able to train or predict anything, you need to initilize the graph. Indeed, we use theano so we need to compile down every function.
 To initialize the network, just call: 
 ``` Python
-LSTM.init_graph()
+Network.init_graph()
 ```
 
 ## Train your network
@@ -96,7 +96,7 @@ Just call the `train` method with the following arguments:
 - `y_train` your expected outputs (same size as `x_train`)
 - `epochs` number of epochs
 
-That all.
+That's all.
 
 ## Predict
 Use the `predict` method taking the following arguments:
@@ -107,11 +107,11 @@ Use the `predict` method taking the following arguments:
 ## Saving and loading weights
 We use pickle to save and load the weights. To save the current weights, just call: 
 ``` Python
-LSTM.load_weights('/path/to/weights')
+Network.load_weights('/path/to/weights')
 ```
 And to save them: 
 ``` Python
-LSTM.save_weights('/path/to/weights')
+Network.save_weights('/path/to/weights')
 ```
 
 ## Some examples ?
