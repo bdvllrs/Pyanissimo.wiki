@@ -13,7 +13,7 @@ Network = LSTM(nb_inputs, learning_rate, debug)
 ```
 The LSTM object takes 3 arguments 
 - the number of input of your network (i.e. the number of neurons)
-- the learning rate (this can be redifined later on)
+- the learning rate
 - a debug mode if true, the class will print several indications on the progress.
 
 When you initialize the class, an input layer (of `nb_inputs` neurons) is automatically created.
