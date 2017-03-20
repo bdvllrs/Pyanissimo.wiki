@@ -113,3 +113,6 @@ And to save them:
 ``` Python
 LSTM.save_weights('/path/to/weights')
 ```
+
+## Some examples ?
+Just see `ex/main.py` or `ex/binary.py`.
