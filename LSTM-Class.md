@@ -1,7 +1,7 @@
 You can use the LSTM Class for any project needing a LSTM neural network. For instance, `ex/binary.py` uses the class to count in binary. Here is a little documentation to learn how to use the class.
 
 # LSTM
-The class LSTM allows you to create quickly a neural neutwork as the methods train and predict are available out of the box. 
+The class LSTM allows you to quickly create a neural neutwork.
 Start your project by importing `LSTM.py` then create an new LSTM object representing your network:
 
 ``` Python
