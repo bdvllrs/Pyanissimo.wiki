@@ -21,8 +21,8 @@ and adapt the `device.root` to your cuda installation path.
 # On Windows
 
 It is more complicated to install theano. You have two choices:
-- either you use a Linux virtual machine and follow the previous step
-- or if you have more time, you follow the next steps
+- either use a Linux virtual machine and follow the previous step
+- or if you have more time, follow the next steps
 
 To install on Windows:
 - Make sure you have Python 3. installed (otherwise install it through [Anaconda](https://www.continuum.io/downloads) to get the dependencies theano needs right away.
