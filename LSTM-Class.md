@@ -92,7 +92,7 @@ Network.init_graph()
 
 ## Train your network
 Just call the `train` method with the following arguments: 
-- `x_train` your training set (of size `N*T*nb_inputs` where N is the number of examples, T is the the time (LSTM layers work through time) ans nb_inputs is the number of neurons of your input_layer (you know, the one you gave directly into the init method).
+- `x_train` your training set (array of size `N*T*nb_inputs` where N is the number of examples, T is the the time (LSTM layers work through time) and nb_inputs is the number of neurons of your input_layer (you know, the one you gave directly into the init method).
 - `y_train` your expected outputs (same size as `x_train`)
 - `epochs` number of epochs
 
