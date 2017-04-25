@@ -27,7 +27,7 @@ Two types of layers are available :
 
 ### Simple Layer
 To add a simple layer, simply call the `add_simple_layer` method.
-It takes following arguments : 
+It takes the following arguments : 
 - `length` meaning the number of neurons
 - (facultative) `weights` the initial weights to attribute to the layer (by default, random weights are attributed). It must be of size 
 ``` 
